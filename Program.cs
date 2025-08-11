@@ -130,7 +130,7 @@ class ExpressionCalculation
 			}
 		}
 
-		return stackDValues.Count > 0 ? stackDValues.Pop() : 0;
+		return stackDValues.Pop();
 	}
 }
 
